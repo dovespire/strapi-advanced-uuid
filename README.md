@@ -111,3 +111,5 @@ If you want to say **Thank You** and/or support the active development of `Strap
 ## 🧾 License
 
 This plugin is licensed under the MIT License. See the [LICENSE](https://github.com/dovespire/strapi-advanced-uuid/blob/main/LICENSE) file for more information.
+
+Advanced UUID is not affiliated with, endorsed by or sponsored by Strapi Solutions SAS. Strapi is a trademark of Strapi Solutions SAS.
