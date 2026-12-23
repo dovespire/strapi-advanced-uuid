@@ -10,7 +10,5 @@
   "form.field.disableRegenerate": "Disable regenerate",
   "form.field.disableRegenerate.description": "Disable regeneration in the UI",
   "form.field.disableAutoFill": "Disable auto fill",
-  "form.field.disableAutoFill.description": "Disable initial auto fill of the UUID. The field becomes editable when this option is enabled.",
-  "form.attribute.item.requiredField": "Required field",
-  "form.attribute.item.requiredField.description": "You won't be able to create an entry if this field is empty"
+  "form.field.disableAutoFill.description": "Disable initial auto fill of the UUID. The field becomes editable when this option is enabled."
 }
