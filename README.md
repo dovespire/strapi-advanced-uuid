@@ -15,6 +15,10 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://dovespire.com/products/advanced-uuid">Website</a> · <a href="https://dovespire.com/docs/advanced-uuid">Documentation</a>
+</p>
+
 The Strapi Advanced UUID Plugin is a custom plugin for Strapi that automatically generates a unique UUID for your content. It also allows you to generate UUID based on your regular expressions.
 
 ## ⚠️ Compatibility with Strapi versions
